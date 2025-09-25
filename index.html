@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixiJS Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Стартовый экран -->
+        <div class="scene-content" id="intro">
+            <p>Необходимо запомнить предметы, <br/>
+                находящиеся на стеллаже, и нажать на <br/>
+                кнопку «запомнил». Когда выключается <br/>
+                свет, кот бегает по комнате и разбрасывает <br/>
+                предметы. После включения света вам <br/>
+                необходимо выбрать, какие предметы <br/>
+                упали с полок</p>
+            <div class="scene-buttons">
+                <button id="StartLearn">Пройти обучение</button>
+                <button id="StartTrening">Начать тренировку</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PixiJS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pixi.js/6.5.8/browser/pixi.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
